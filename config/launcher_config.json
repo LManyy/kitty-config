@@ -1,0 +1,78 @@
+{
+  "title": "Launcher",
+  "git_status_timeout": 3.0,
+  "items": [
+    {
+      "key": "y",
+      "icon": "◫",
+      "label": "Yazi 文件管理",
+      "type": "action",
+      "launch_type": "overlay",
+      "cmd": ["yazi"],
+      "cwd": "inherit"
+    },
+    {
+      "key": "v",
+      "icon": "✎",
+      "label": "Vim 编辑器",
+      "type": "action",
+      "launch_type": "overlay",
+      "cmd": ["bash", "-ic", "vim"],
+      "cwd": "inherit"
+    },
+    {
+      "key": "z",
+      "icon": "⎇",
+      "label": "Lazygit",
+      "type": "action",
+      "launch_type": "overlay",
+      "cmd": ["lazygit"],
+      "cwd": "inherit"
+    },
+    {
+      "key": "s",
+      "icon": "⚙",
+      "label": "+系统信息",
+      "type": "group",
+      "items": [
+        {
+          "key": "t",
+          "icon": "◔",
+          "label": "系统资源监控 (btop)",
+          "type": "action",
+          "launch_type": "overlay",
+          "cmd": ["btop"],
+          "cwd": "inherit"
+        },
+        {
+          "key": "d",
+          "icon": "⛁",
+          "label": "磁盘占用 (df -h)",
+          "type": "action",
+          "launch_type": "overlay",
+          "cmd": ["bash", "-lc", "df -h; echo; read -n 1 -s -r -p '按任意键关闭...'"],
+          "cwd": "inherit"
+        }
+      ]
+    },
+    {
+      "key": "c",
+      "icon": "✎",
+      "label": "编辑 Kitty 配置",
+      "type": "action",
+      "launch_type": "tab",
+      "cmd": ["bash", "-ic", "vim ~/.config/kitty/kitty.conf"],
+      "cwd": "inherit"
+    },
+    {
+      "key": "?",
+      "icon": "⌘",
+      "label": "快捷键帮助面板",
+      "type": "action",
+      "launch_type": "overlay",
+      "allow_remote_control": true,
+      "cmd": ["~/.config/kitty/scripts/keybindings_help.py"],
+      "cwd": "inherit"
+    }
+  ]
+}
